@@ -1,0 +1,30 @@
+Welcome to the qwile wiki!
+
+This is just a list of apps we plan to serve in the future, possible to create in browser.
+
+1. Conductor
+2. Player
+3. Browser
+4. Bin
+5. Notepad
+6. TinyMCE / CKEditor
+7. Paint 
+8. ImageViewer
+9. Chat
+10. CodeEditor
+11. Torrent
+12. Payments wallet
+13. Winrar
+14. Task manager
+
+Widgets:
+
+Calculator
+Clock
+Weather
+Canendar
+Notes
+Trafic jams
+Audio Player
+Audio Redorder
+Valute converter
