@@ -21,12 +21,12 @@ This is just a list of apps we plan to serve in the future, possible to create i
 
 Widgets:
 
-Calculator
-Clock
-Weather
-Canendar
-Notes
-Trafic jams
-Audio Player
-Audio Redorder
-Valute converter
+1. Calculator
+2. Clock
+3. Weather
+4. Canendar
+5. Notes
+6. Trafic jams
+6. Audio Player
+7. Audio Redorder
+8. Valute converter
