@@ -9,7 +9,7 @@ This is just a list of apps we plan to serve in the future, possible to create i
 5. Notepad
 6. TinyMCE / CKEditor
 7. Paint 
-8. ImageViewer
+8. Fleur - Qwile image viewer (Flower logo)
 9. Chat
 10. CodeEditor
 11. Torrent
