@@ -17,8 +17,9 @@ This is just a list of apps we plan to serve in the future, possible to create i
 13. Winrar
 14. Task manager
 15. Page visual editor
-16. Project management software
-17. Games
+16. Audio Redorder 
+17. Project management software
+18. Games
 
 Widgets:
 
@@ -29,5 +30,5 @@ Widgets:
 5. Notes
 6. Trafic jams
 6. Audio Player
-7. Audio Redorder
-8. Valute converter
+7. Valute converter
+8. Radio 
