@@ -1,0 +1,8 @@
+- UI/UX Desinger
+- Graphic Designer
+- Front-End Developer
+- Client-side JavaScript Developer
+- Server-side JavaScript Developer
+- Linux Administrator
+- SEO Specialist
+- Leading Developer
