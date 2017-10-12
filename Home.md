@@ -21,6 +21,7 @@ This is just a list of apps we plan to serve in the future, possible to create i
 17. Project management software
 18. Games
 19. Mail Program
+20. Excel files editor
 
 Widgets:
 
