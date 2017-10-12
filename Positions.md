@@ -5,4 +5,5 @@
 - Server-side JavaScript Developer
 - Linux Administrator
 - SEO Specialist
+- Security Specialist
 - Leading Developer
