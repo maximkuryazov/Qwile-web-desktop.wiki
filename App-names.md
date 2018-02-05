@@ -1,2 +1,2 @@
-Plasma - Video player
-Fleur - Image viewer
+* Plasma - Video player
+* Fleur - Image viewer
