@@ -24,6 +24,7 @@ This is just a list of apps we plan to serve in the future, possible to create i
 20. Excel files editor
 21. Animator - Animation editor
 22. Database management software
+23. Adobe Reader
 
 Widgets:
 
